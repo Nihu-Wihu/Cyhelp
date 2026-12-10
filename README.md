@@ -3,7 +3,7 @@ This project started from the Girls Who Code CyHelp Project and was customized i
 
 Demo --> 
 
-![Screenshot of Breach Bot web app](screenshot.png)
+<img width="565" height="250" alt="Screenshot2026-11-29130140" src="https://github.com/user-attachments/assets/9be356ce-3917-4649-90a7-2e6d017382e7" />
 
 ### Project Requirements
 This project includes:
