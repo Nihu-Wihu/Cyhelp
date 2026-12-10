@@ -4,8 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Breach Bot - CyHelp</title>
-  <link rel="stylesheet" href="https://pyscript.net" />
-  <script type="module" src="https://pyscript.net"></script>
+  <!-- Enables interactive input() workers on GitHub Pages -->
+  <script src="https://jsdelivr.net"></script>
+  <!-- PyScript CSS & Core JS -->
+  <link rel="stylesheet" href="https://pyscript.net/releases/2025.2.3/core.css" />
+  <script type="module" src="https://pyscript.net/releases/2025.2.3/core.js"></script>
   <style>
     body {
       margin: 0;
@@ -19,11 +22,13 @@
     }
     h1 {
       color: #38bdf8;
-      margin-bottom: 10px;
+      margin-bottom: 16px;
     }
     .terminal-box {
       width: 100%;
       max-width: 750px;
+      min-height: 400px;
+      background-color: #000000;
       border-radius: 12px;
       overflow: hidden;
       box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
@@ -31,7 +36,7 @@
   </style>
 </head>
 <body>
-  <h1>🤖 Breach Bot: ILOVEYOU Virus(2000)</h1>
+  <h1>🤖 Breach Bot: ILOVEYOU Virus (2000)</h1>
   <div class="terminal-box">
     <script type="py" src="./main.py" terminal worker></script>
   </div>
